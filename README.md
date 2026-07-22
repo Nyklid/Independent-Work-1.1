@@ -4,7 +4,7 @@
 Напишите программу на языке Java, которая вычисляет площадь круга с заданным радиусом и выводит результат на экран.
 
 Решение:
-import java.util.Scanner;
+``` import java.util.Scanner;
 
 public class firstTask {
     public static void main(String[] args) {
@@ -16,13 +16,13 @@ public class firstTask {
         scanner.close();
     }
 }
-
+``` 
 
 Задание 2
 Попросите пользователя ввести температуру в градусах Цельсия (тип данных double) и преобразуйте ее в градусы Фаренгейта, используя формулу F = (C * 9/5) + 32.
 
 Решение:
-import java.util.Scanner;
+``` import java.util.Scanner;
 
 public class secondTask {
     public static void main(String[] args) {
@@ -33,13 +33,13 @@ public class secondTask {
         scanner.close();
     }
 }
-
+``` 
 
 Задание 3
 Попросите пользователя ввести длины трех сторон треугольника (тип данных double). Затем используйте полупериметр и формулу Герона для вычисления площади треугольника.
 
 Решение:
-import java.util.Scanner;
+``` import java.util.Scanner;
 
 public class thirdTask {
     public static void main(String[] args) {
@@ -56,3 +56,4 @@ public class thirdTask {
         scanner.close();
     }
 }
+``` 
